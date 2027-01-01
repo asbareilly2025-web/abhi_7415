@@ -1,0 +1,409 @@
+/* Reset default spacing */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: Arial, sans-serif; background: #f1f5f9; color: #1e293b; }
+
+
+
+/* ================================
+   MODERN HOME HERO SECTION
+================================ */
+
+.hero {
+  min-height: 570px;
+  padding: 70px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  overflow: hidden;
+  position: relative;
+
+  background:
+    radial-gradient(circle at 85% 20%,
+    #dbeafe 0%, transparent 35%),
+    linear-gradient(135deg, #f8fafc, #e8efff);
+
+  border-radius: 0 0 30px 30px;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 570px;
+  z-index: 2;
+  animation: slideIn 0.9s ease;
+}
+
+.sale-tag {
+  display: inline-block;
+  background: #fff0db;
+  color: #e07813;
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 5vw, 65px);
+  line-height: 1.1;
+  color: #14213d;
+  margin: 25px 0;
+  font-weight: 800;
+}
+
+.hero h1 span {
+  display: block;
+  color: #2563eb;
+}
+
+.hero-content p {
+  color: #64748b;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 480px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.hero-btn {
+  text-decoration: none;
+  padding: 15px 28px;
+  border-radius: 12px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: white;
+  box-shadow: 0 8px 20px #2563eb40;
+}
+
+.primary-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-4px);
+}
+
+.secondary-btn {
+  color: #1e293b;
+  border: 2px solid #cbd5e1;
+  background: white;
+}
+
+.secondary-btn:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+  transform: translateY(-4px);
+}
+
+.hero-info {
+  display: flex;
+  gap: 40px;
+  margin-top: 45px;
+}
+
+.hero-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hero-info strong {
+  font-size: 19px;
+  color: #14213d;
+}
+
+.hero-info small {
+  color: #64748b;
+}
+
+.hero-image {
+  flex: 1;
+  max-width: 520px;
+  position: relative;
+  animation: floatImage 4s ease-in-out infinite;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 25px;
+  box-shadow: 0 25px 60px #1e293b30;
+}
+
+.floating-badge {
+  position: absolute;
+  bottom: 25px;
+  left: -25px;
+  background: white;
+  padding: 18px 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 35px #0002;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.floating-badge strong {
+  color: #e11d48;
+  font-size: 23px;
+}
+
+.floating-badge span {
+  color: #475569;
+  font-size: 13px;
+}
+
+/* ANIMATIONS */
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes floatImage {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 55px 6%;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-content p {
+    margin: auto;
+  }
+
+  .hero-buttons,
+  .hero-info {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 550px;
+  }
+
+  .floating-badge {
+    left: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-info {
+    gap: 20px;
+  }
+
+  .hero-image img {
+    height: 260px;
+  }
+}
+
+
+/* Header and menu */
+header {
+  background: #1e293b;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+nav a { color: white; text-decoration: none; margin-left: 20px; }
+nav a:hover { color: #facc15; }
+
+main { max-width: 1000px; margin: auto; padding: 25px; min-height: 75vh; }
+h2 { text-align: center; margin: 20px 0; }
+
+/* Home page banner */
+.banner { background: #2563eb; color: white; text-align: center; padding: 50px 20px; border-radius: 10px; }
+.banner p { margin-bottom: 20px; }
+
+/* Product cards */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+.card:hover { transform: translateY(-5px); }
+.card img { width: 100%; height: 140px; }
+.price { color: #16a34a; font-weight: bold; margin: 8px 0 15px; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: #f59e0b;
+  color: #1e293b;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+.btn:hover { background: #facc15; }
+
+/* Cart table */
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { border: 1px solid #cbd5e1; padding: 12px; text-align: center; }
+.center { text-align: center; margin-top: 20px; }
+
+/* Contact form */
+form { background: white; max-width: 450px; margin: auto; padding: 25px; border-radius: 10px; }
+label { display: block; margin-bottom: 5px; }
+input, textarea { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #cbd5e1; border-radius: 5px; }
+
+footer { background: #1e293b; color: white; text-align: center; padding: 15px; }
+
+/* Single page: smooth scrolling and a menu that stays on top */
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+header { position: sticky; top: 0; z-index: 1; }
+main > div { margin-bottom: 60px; }
+
+/* ---------- Add to cart and favourites (CSS only) ---------- */
+
+/* Hide the checkbox. The label works as the button */
+.toggle { position: absolute; opacity: 0; }
+
+.cart-btn::after { content: "Add to Cart"; }
+.toggle:checked + .cart-btn { background: #ef4444; color: white; }
+.toggle:checked + .cart-btn::after { content: "Remove from Cart"; }
+
+.fav-btn { display: block; margin-top: 12px; cursor: pointer; }
+.fav-btn::after { content: "\2661  Add to Favourites"; }
+.toggle:checked + .fav-btn { color: #e11d48; font-weight: bold; }
+.toggle:checked + .fav-btn::after { content: "\2665  Favourite"; }
+
+/* Show where the keyboard is */
+.toggle:focus-visible + label { outline: 2px solid #2563eb; }
+
+.remove { color: #ef4444; cursor: pointer; text-decoration: underline; }
+.favs { list-style: none; max-width: 450px; margin: auto; }
+.favs li { background: white; padding: 12px; margin-bottom: 8px; display: flex; justify-content: space-between; }
+
+/* Grand total: CSS counter adds the price of each selected product */
+body { counter-reset: total; }
+.total::after { content: counter(total); }
+#cart-headphones:checked { counter-increment: total 999; }
+#cart-watch:checked { counter-increment: total 1499; }
+#cart-shoes:checked { counter-increment: total 1199; }
+#cart-bag:checked { counter-increment: total 799; }
+#cart-tshirt:checked { counter-increment: total 399; }
+#cart-bottle:checked { counter-increment: total 249; }
+
+/* Hide cart rows and favourites that are not selected */
+body:not(:has(#cart-headphones:checked)) .row-headphones { display: none; }
+body:not(:has(#fav-headphones:checked)) .like-headphones { display: none; }
+body:not(:has(#cart-watch:checked)) .row-watch { display: none; }
+body:not(:has(#fav-watch:checked)) .like-watch { display: none; }
+body:not(:has(#cart-shoes:checked)) .row-shoes { display: none; }
+body:not(:has(#fav-shoes:checked)) .like-shoes { display: none; }
+body:not(:has(#cart-bag:checked)) .row-bag { display: none; }
+body:not(:has(#fav-bag:checked)) .like-bag { display: none; }
+body:not(:has(#cart-tshirt:checked)) .row-tshirt { display: none; }
+body:not(:has(#fav-tshirt:checked)) .like-tshirt { display: none; }
+body:not(:has(#cart-bottle:checked)) .row-bottle { display: none; }
+body:not(:has(#fav-bottle:checked)) .like-bottle { display: none; }
+
+/* ---------- Payment and order success screen ---------- */
+
+/* Pay button appears only when cart has a product and form is correct */
+.pay-btn { display: none; }
+body:has([id^="cart-"]:checked) form:valid .pay-btn { display: inline-block; }
+body:has([id^="cart-"]:checked) form:valid .hint { display: none; }
+.hint { color: #64748b; }
+input:user-invalid, textarea:user-invalid { border-color: #ef4444; }
+
+/* Full page blur screen */
+.success {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: rgba(15, 23, 42, 0.5);
+  backdrop-filter: blur(10px);
+  justify-content: center;
+  align-items: center;
+}
+body:has([id^="cart-"]:checked):has(form:valid #order:checked) .success { display: flex; }
+
+.success-box {
+  display: grid;
+  background: white;
+  width: 90%;
+  max-width: 380px;
+  padding: 35px 25px;
+  border-radius: 16px;
+  text-align: center;
+  animation: pop 0.4s ease;
+}
+/* Loader and message share the same place */
+.loader, .done { grid-area: 1 / 1; align-self: center; }
+.done p { margin-bottom: 8px; }
+.demo { color: #64748b; font-size: 13px; }
+
+/* Step 1: spinner for 2 seconds */
+.loader { animation: hide 0s 2s forwards; }
+.spinner {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  border: 7px solid #e2e8f0;
+  border-top-color: #2563eb;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* Step 2: success message */
+.done { visibility: hidden; animation: show 0s 2s forwards; }
+
+/* Right mark is drawn like a pen stroke */
+.tick { width: 110px; fill: none; stroke: #16a34a; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.tick circle { stroke-dasharray: 283; stroke-dashoffset: 283; animation: draw 0.6s 2s forwards; }
+.tick path { stroke-dasharray: 70; stroke-dashoffset: 70; animation: draw 0.4s 2.6s forwards; }
+
+@keyframes pop  { from { transform: scale(0.6); opacity: 0; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes hide { to { visibility: hidden; } }
+@keyframes show { to { visibility: visible; } }
+@keyframes draw { to { stroke-dashoffset: 0; } }

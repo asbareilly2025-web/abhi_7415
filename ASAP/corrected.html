@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEasy</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+  <header>
+    <h1>student-era</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#cart">Cart</a>
+      <a href="#favourites">Favourites</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+<!-- HOME SECTION -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <span class="sale-tag">🔥 SPECIAL STUDENT OFFER</span>
+
+    <h1>
+      Big Student Sale
+      <span>Big Savings, Better Living!</span>
+    </h1>
+
+    <p>
+      Discover amazing products at student-friendly prices.
+      Upgrade your lifestyle without emptying your wallet.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#products" class="hero-btn primary-btn">
+        Shop Now →
+      </a>
+
+      <a href="#products" class="hero-btn secondary-btn">
+        Explore Products
+      </a>
+    </div>
+
+    <div class="hero-info">
+      <div>
+        <strong>50% OFF</strong>
+        <small>Special Discounts</small>
+      </div>
+
+      <div>
+        <strong>100% Quality</strong>
+        <small>Trusted Products</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img
+      src="https://images.unsplash.com/photo-1607082349566-187342175e2f?w=900"
+      alt="Shopping sale products"
+    />
+
+    <div class="floating-badge">
+      <strong>SALE!</strong>
+      <span>Up to 50% OFF</span>
+    </div>
+  </div>
+</section>
+
+    
+
+    <h2>Featured Products</h2>
+    <div class="products">
+      <div class="card">
+        <img src="headphone.jpg" alt="Headphones">
+        <h3>Headphones</h3>
+        <p class="price">&#8377;999</p>
+        <a href="#products" class="btn">View</a>
+      </div>
+      <div class="card">
+        <img src="watch.jpg" alt="Smart Watch">
+        <h3>Smart Watch</h3>
+        <p class="price">&#8377;1499</p>
+        <a href="#products" class="btn">View</a>
+      </div>
+      <div class="card">
+        <img src="shoes.jpg" alt="Sports Shoes">
+        <h3>Sports Shoes</h3>
+        <p class="price">&#8377;1199</p>
+        <a href="#products" class="btn">View</a>
+      </div>
+    </div>
+    </div>    
+
+    <!-- PRODUCTS SECTION -->
+    <div id="products">
+    <h2>All Products</h2>
+    <div class="products">
+      <div class="card">
+        <img src="headphone.jpg" alt="Headphones">
+        <h3>Headphones</h3>
+        <p class="price">&#8377;999</p>
+        <input type="checkbox" id="cart-headphones" class="toggle">
+        <label for="cart-headphones" class="btn cart-btn"></label>
+        <input type="checkbox" id="fav-headphones" class="toggle">
+        <label for="fav-headphones" class="fav-btn"></label>
+      </div>
+      <div class="card">
+        <img src="watch.jpg" alt="Smart Watch">
+        <h3>Smart Watch</h3>
+        <p class="price">&#8377;1499</p>
+        <input type="checkbox" id="cart-watch" class="toggle">
+        <label for="cart-watch" class="btn cart-btn"></label>
+        <input type="checkbox" id="fav-watch" class="toggle">
+        <label for="fav-watch" class="fav-btn"></label>
+      </div>
+      <div class="card">
+        <img src="shoes.jpg" alt="Sports Shoes">
+        <h3>Sports Shoes</h3>
+        <p class="price">&#8377;1199</p>
+        <input type="checkbox" id="cart-shoes" class="toggle">
+        <label for="cart-shoes" class="btn cart-btn"></label>
+        <input type="checkbox" id="fav-shoes" class="toggle">
+        <label for="fav-shoes" class="fav-btn"></label>
+      </div>
+      <div class="card">
+        <img src="school bag.jpg" alt="Backpack">
+        <h3>Backpack</h3>
+        <p class="price">&#8377;799</p>
+        <input type="checkbox" id="cart-bag" class="toggle">
+        <label for="cart-bag" class="btn cart-btn"></label>
+        <input type="checkbox" id="fav-bag" class="toggle">
+        <label for="fav-bag" class="fav-btn"></label>
+      </div>
+      <div class="card">
+        <img src="tshirt.jpg" alt="T-Shirt">
+        <h3>T-Shirt</h3>
+        <p class="price">&#8377;399</p>
+        <input type="checkbox" id="cart-tshirt" class="toggle">
+        <label for="cart-tshirt" class="btn cart-btn"></label>
+        <input type="checkbox" id="fav-tshirt" class="toggle">
+        <label for="fav-tshirt" class="fav-btn"></label>
+      </div>
+      <div class="card">
+        <img src="bottel.jpg" alt="Water Bottle">
+        <h3>Water Bottle</h3>
+        <p class="price">&#8377;249</p>
+        <input type="checkbox" id="cart-bottle" class="toggle">
+        <label for="cart-bottle" class="btn cart-btn"></label>
+        <input type="checkbox" id="fav-bottle" class="toggle">
+        <label for="fav-bottle" class="fav-btn"></label>
+      </div>
+    </div>
+    </div>
+
+    <!-- CART SECTION -->
+    <div id="cart">
+    <h2>Your Cart</h2>
+    <table>
+      <tr><th>Product</th><th>Price</th><th>Action</th></tr>
+      <tr class="row-headphones"><td>Headphones</td><td>&#8377;999</td><td><label for="cart-headphones" class="remove">Remove</label></td></tr>
+      <tr class="row-watch"><td>Smart Watch</td><td>&#8377;1499</td><td><label for="cart-watch" class="remove">Remove</label></td></tr>
+      <tr class="row-shoes"><td>Sports Shoes</td><td>&#8377;1199</td><td><label for="cart-shoes" class="remove">Remove</label></td></tr>
+      <tr class="row-bag"><td>Backpack</td><td>&#8377;799</td><td><label for="cart-bag" class="remove">Remove</label></td></tr>
+      <tr class="row-tshirt"><td>T-Shirt</td><td>&#8377;399</td><td><label for="cart-tshirt" class="remove">Remove</label></td></tr>
+      <tr class="row-bottle"><td>Water Bottle</td><td>&#8377;249</td><td><label for="cart-bottle" class="remove">Remove</label></td></tr>
+      <tr><th>Grand Total</th><th class="total">&#8377;</th><th></th></tr>
+    </table>
+    <p class="center"><a href="#contact" class="btn">Place Order</a></p>
+    </div>
+
+    <!-- FAVOURITES SECTION -->
+    <div id="favourites">
+    <h2>My Favourites</h2>
+    <ul class="favs">
+      <li class="like-headphones">Headphones - &#8377;999 <label for="fav-headphones" class="remove">Remove</label></li>
+      <li class="like-watch">Smart Watch - &#8377;1499 <label for="fav-watch" class="remove">Remove</label></li>
+      <li class="like-shoes">Sports Shoes - &#8377;1199 <label for="fav-shoes" class="remove">Remove</label></li>
+      <li class="like-bag">Backpack - &#8377;799 <label for="fav-bag" class="remove">Remove</label></li>
+      <li class="like-tshirt">T-Shirt - &#8377;399 <label for="fav-tshirt" class="remove">Remove</label></li>
+      <li class="like-bottle">Water Bottle - &#8377;249 <label for="fav-bottle" class="remove">Remove</label></li>
+    </ul>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <div id="contact">
+    <h2>Contact and Order Form</h2>
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" pattern="[0-9]{10}" title="Enter 10 digits" required>
+
+      <label for="address">Address</label>
+      <textarea id="address" rows="4" required></textarea>
+
+      <input type="checkbox" id="order" class="toggle">
+      <label for="order" class="btn pay-btn">Pay &amp; Confirm Order</label>
+      <p class="hint">Add a product to the cart and fill all details to pay.</p>
+    </form>
+    </div>
+  </main>
+
+  <!-- ORDER SUCCESS SCREEN -->
+  <div class="success">
+    <div class="success-box">
+      <div class="loader">
+        <div class="spinner"></div>
+        <p>Processing payment...</p>
+      </div>
+      <div class="done">
+        <svg class="tick" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="45" />
+          <path d="M28 52 L44 68 L73 36" />
+        </svg>
+        <h2>Congratulations!</h2>
+        <p>Your order is confirmed.</p>
+        <p>Thank you for shopping with ShopEasy.</p>
+        <p class="demo">Demo payment - no real money is used.</p>
+        <label for="order" class="btn">Continue Shopping</label>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>student-era - End Semester Project</p>
+    <P>by: abhinav singh
+       2026b15310352
+    </P>
+
+  </footer>
+
+</body>
+</html>
